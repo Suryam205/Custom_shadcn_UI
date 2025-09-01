@@ -1,0 +1,46 @@
+{
+  "name": "shadcn-plus-mcp",
+  "version": "1.0.0",
+  "description": "Shadcn++ MCP server for AI agent component generation",
+  "main": "mcp/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "mcp:start": "tsx mcp/server.ts",
+    "mcp:dev": "tsx watch mcp/server.ts",
+    "generate:component": "tsx mcp/generators/generate-component.ts",
+    "validate:all": "tsx mcp/generators/validate-components.ts",
+    "update:registry": "tsx mcp/generators/update-registry.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "@radix-ui/react-slot": "^1.0.2",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "lucide-react": "^0.294.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.0.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.10",
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "tailwindcss": "^3.3.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.2.0"
+  },
+  "keywords": [
+    "shadcn",
+    "mcp",
+    "ai",
+    "components",
+    "ui",
+    "typescript",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

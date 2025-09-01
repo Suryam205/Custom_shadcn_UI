@@ -1,0 +1,479 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-08-21T12:58:13.661Z",
+    "totalComponents": 44
+  },
+  "components": {
+    "button": {
+      "name": "button",
+      "category": "ui",
+      "type": "basic",
+      "description": "A button component with various variants and sizes",
+      "filePath": "components/ui/button.tsx",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "clsx"
+      ],
+      "props": {
+        "variant": {
+          "type": "string",
+          "default": "default",
+          "options": [
+            "default",
+            "destructive",
+            "outline",
+            "secondary",
+            "ghost",
+            "link"
+          ]
+        },
+        "size": {
+          "type": "string",
+          "default": "default",
+          "options": [
+            "default",
+            "sm",
+            "lg",
+            "icon"
+          ]
+        },
+        "asChild": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    "input": {
+      "name": "input",
+      "category": "ui",
+      "type": "basic",
+      "description": "An input component with consistent styling",
+      "filePath": "components/ui/input.tsx",
+      "dependencies": [
+        "clsx"
+      ],
+      "props": {
+        "type": {
+          "type": "string",
+          "default": "text"
+        },
+        "placeholder": {
+          "type": "string"
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    "card": {
+      "name": "card",
+      "category": "ui",
+      "type": "layout",
+      "description": "A card component for displaying content in a contained area",
+      "filePath": "components/ui/card.tsx",
+      "dependencies": [
+        "clsx"
+      ],
+      "props": {
+        "className": {
+          "type": "string"
+        }
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    "dialog": {
+      "name": "dialog",
+      "category": "ui",
+      "type": "complex",
+      "description": "A dialog component for modal interactions",
+      "filePath": "components/ui/dialog.tsx",
+      "dependencies": [
+        "@radix-ui/react-dialog"
+      ],
+      "props": {
+        "open": {
+          "type": "boolean",
+          "default": false
+        },
+        "onOpenChange": {
+          "type": "function",
+          "signature": "(open: boolean) => void"
+        }
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    "kanbanboard": {
+      "name": "kanbanboard",
+      "category": "custom",
+      "type": "complex",
+      "description": "A drag-and-drop kanban board component",
+      "filePath": "components/custom/kanbanboard.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {
+        "columns": "Column[]",
+        "items": "Item[]",
+        "onDragEnd": "(result: DropResult) => void"
+      },
+      "createdAt": "2025-08-18T10:38:33.339Z",
+      "updatedAt": "2025-08-18T10:38:33.339Z"
+    },
+    "DemoComponent": {
+      "category": "demo",
+      "type": "basic",
+      "description": "A demo component for testing",
+      "dependencies": [
+        "react",
+        "class-variance-authority"
+      ],
+      "props": {
+        "text": {
+          "type": "string",
+          "default": "Hello World"
+        }
+      },
+      "updatedAt": "2025-08-18T10:38:33.344Z"
+    },
+    "userform": {
+      "name": "userform",
+      "category": "form",
+      "type": "form",
+      "description": "A form component",
+      "filePath": "components/form/userform.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "@radix-ui/react-label"
+      ],
+      "props": {},
+      "createdAt": "2025-08-18T05:01:46.493Z",
+      "updatedAt": "2025-08-18T05:01:46.493Z"
+    },
+    "datatable": {
+      "name": "datatable",
+      "category": "custom",
+      "type": "data",
+      "description": "Advanced data table component with sorting, filtering, search, and pagination capabilities",
+      "filePath": "components/custom/datatable.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {
+        "data": {
+          "type": "array",
+          "description": "Array of data objects to display"
+        },
+        "columns": {
+          "type": "array",
+          "description": "Column definitions with key, label, sortable, filterable, and render properties"
+        },
+        "loading": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show loading state"
+        },
+        "error": {
+          "type": "string",
+          "description": "Error message to display"
+        },
+        "pageSize": {
+          "type": "number",
+          "default": 10,
+          "description": "Number of items per page"
+        },
+        "showPagination": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show pagination controls"
+        },
+        "showSearch": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show search input"
+        },
+        "showFilters": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show column filters"
+        }
+      },
+      "createdAt": "2025-08-21T12:58:13.661Z",
+      "updatedAt": "2025-08-21T12:58:13.661Z"
+    },
+    "dashboard": {
+      "name": "dashboard",
+      "category": "layout",
+      "type": "layout",
+      "description": "A layout component",
+      "filePath": "components/layout/dashboard.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx"
+      ],
+      "props": {},
+      "createdAt": "2025-08-18T05:16:45.272Z",
+      "updatedAt": "2025-08-18T05:16:45.273Z"
+    },
+    "timeline": {
+      "name": "timeline",
+      "category": "custom",
+      "type": "complex",
+      "description": "A complex component",
+      "filePath": "components/custom/timeline.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:47:33.609Z",
+      "updatedAt": "2025-08-19T12:47:33.610Z"
+    },
+    "fileupload": {
+      "name": "fileupload",
+      "category": "custom",
+      "type": "form",
+      "description": "A form component",
+      "filePath": "components/custom/fileupload.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "@radix-ui/react-label"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:47:39.404Z",
+      "updatedAt": "2025-08-19T12:47:39.404Z"
+    },
+    "testcomponent": {
+      "name": "testcomponent",
+      "category": "custom",
+      "type": "basic",
+      "description": "A basic component",
+      "filePath": "components/custom/testcomponent.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:50:26.230Z",
+      "updatedAt": "2025-08-19T12:50:26.231Z"
+    },
+    "custombutton": {
+      "name": "custombutton",
+      "category": "custom",
+      "type": "basic",
+      "description": "A basic component",
+      "filePath": "components/custom/custombutton.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:50:26.459Z",
+      "updatedAt": "2025-08-19T12:50:26.460Z"
+    },
+    "customform": {
+      "name": "customform",
+      "category": "custom",
+      "type": "form",
+      "description": "A form component",
+      "filePath": "components/custom/customform.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "@radix-ui/react-label"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:50:26.744Z",
+      "updatedAt": "2025-08-19T12:50:26.744Z"
+    },
+    "customlayout": {
+      "name": "customlayout",
+      "category": "custom",
+      "type": "layout",
+      "description": "A layout component",
+      "filePath": "components/custom/customlayout.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:50:26.975Z",
+      "updatedAt": "2025-08-19T12:50:26.976Z"
+    },
+    "customdata": {
+      "name": "customdata",
+      "category": "custom",
+      "type": "data",
+      "description": "A data component",
+      "filePath": "components/custom/customdata.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:50:27.206Z",
+      "updatedAt": "2025-08-19T12:50:27.207Z"
+    },
+    "calendar": {
+      "name": "calendar",
+      "category": "custom",
+      "type": "complex",
+      "description": "A complex component",
+      "filePath": "components/custom/calendar.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:51:02.331Z",
+      "updatedAt": "2025-08-19T12:51:02.332Z"
+    },
+    "richtexteditor": {
+      "name": "richtexteditor",
+      "category": "custom",
+      "type": "complex",
+      "description": "A complex component",
+      "filePath": "components/custom/richtexteditor.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:51:02.564Z",
+      "updatedAt": "2025-08-19T12:51:02.565Z"
+    },
+    "filemanager": {
+      "name": "filemanager",
+      "category": "custom",
+      "type": "data",
+      "description": "A data component",
+      "filePath": "components/custom/filemanager.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:51:02.801Z",
+      "updatedAt": "2025-08-19T12:51:02.801Z"
+    },
+    "notificationcenter": {
+      "name": "notificationcenter",
+      "category": "custom",
+      "type": "complex",
+      "description": "A complex component",
+      "filePath": "components/custom/notificationcenter.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "lucide-react"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:51:03.040Z",
+      "updatedAt": "2025-08-19T12:51:03.040Z"
+    },
+    "userprofile": {
+      "name": "userprofile",
+      "category": "custom",
+      "type": "form",
+      "description": "A form component",
+      "filePath": "components/custom/userprofile.tsx",
+      "dependencies": [
+        "react",
+        "class-variance-authority",
+        "clsx",
+        "@radix-ui/react-label"
+      ],
+      "props": {},
+      "createdAt": "2025-08-19T12:51:03.274Z",
+      "updatedAt": "2025-08-19T12:51:03.275Z"
+    }
+  },
+  "categories": {
+    "ui": {
+      "name": "UI Components",
+      "description": "Core UI components from Shadcn/ui",
+      "count": 4
+    },
+    "custom": {
+      "name": "Custom Components",
+      "description": "Extended components built for specific use cases",
+      "count": 39
+    },
+    "form": {
+      "name": "Form Components",
+      "description": "Components for building forms and data entry",
+      "count": 1
+    },
+    "layout": {
+      "name": "Layout Components",
+      "description": "Components for page and content layout",
+      "count": 2
+    },
+    "data": {
+      "name": "Data Components",
+      "description": "Components for displaying and interacting with data",
+      "count": 1
+    }
+  },
+  "templates": {
+    "basic": {
+      "name": "Basic Component",
+      "description": "Simple component with basic props",
+      "complexity": "low"
+    },
+    "complex": {
+      "name": "Complex Component",
+      "description": "Component with multiple variants and complex logic",
+      "complexity": "high"
+    },
+    "form": {
+      "name": "Form Component",
+      "description": "Component designed for form interactions",
+      "complexity": "medium"
+    },
+    "layout": {
+      "name": "Layout Component",
+      "description": "Component for structuring page layout",
+      "complexity": "medium"
+    },
+    "data": {
+      "name": "Data Component",
+      "description": "Component for displaying and managing data",
+      "complexity": "high"
+    }
+  }
+}

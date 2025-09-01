@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["@shadcn/ui@latest", "mcp"],
+      "cwd": "/Users/suryamkandapu/Desktop/MCP"
+    },
+    "shadcn-plus": {
+      "command": "npm",
+      "args": ["run", "mcp:start"],
+      "cwd": "/Users/suryamkandapu/Desktop/MCP"
+    }
+  }
+}
